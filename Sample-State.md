@@ -85,12 +85,16 @@
         },
         task_followings: {
             1:{
-
+                id: 1,
+                task_id: 4, 
+                user_id: 2
             }
         },
         task_likings: {
             1: {
-
+                id: 1,
+                task_id: 4, 
+                user_id: 1
             }
         }
     },
@@ -99,10 +103,11 @@
     },
     errors: {
         login: ["Incorrect username/password combination"],
-        tradeForm: ["Not enough buying power"],
     },
     session: { 
         currentUserId: 1 
     }
+}
+
 }
 ```
