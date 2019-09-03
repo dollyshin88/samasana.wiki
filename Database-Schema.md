@@ -77,7 +77,7 @@
 | `id`            | integer       | not null, primary key        |
 | `name`          | string        | not null, indexed            |
 | `color`         | string        | not null                     |
-| `workspace`     | string        | not null                     |
+| `workspace_id`  | string        | not null, foreign key        |
 | `created_at`    | datetime      | not null                     |
 | `updated_at`    | datetime      | not null                     |
 
