@@ -18,7 +18,7 @@
 | `id`              | integer       | not null, primary key                 |
 | `name`            | string        | not null                              |
 | `notes`           | text          |                                       |
-| `assignee`        | integer       | foreign key (User), indexed           |
+| `assignee_id`     | integer       | foreign key (User), indexed           |
 | `assignee_status` | string        | values: inbox, today, upcoming, later |
 | `created_at`      | datetime      | not null                              |
 | `completed`       | boolean       | default false, values: true, false    |
@@ -73,7 +73,6 @@
 | **column name** | **data type** | **details**                  |
 | --------------- | ------------- | ---------------------------- |
 | `id`            | integer       | not null, primary key        |
-| `followers`     | integer       | foreign key (Users), indexed |
 | `name`          | string        | not null, indexed            |
 | `color`         | string        | not null                     |
 | `workspace`     | string        | not null                     |
