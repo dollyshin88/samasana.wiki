@@ -110,7 +110,7 @@
 
 ***
 
-# BONUS
+# Bonus Scope
 
 ## `comments`
 
