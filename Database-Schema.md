@@ -36,7 +36,7 @@
 | **column name** | **data type** | **details**                       |
 | --------------- | ------------- | --------------------------------- |
 | `id`            | integer       | not null, primary key             |
-| `color`         | string        | see below                         |
+| `color`         | string        | values: see below                 |
 | `notes`         | text          |                                   |
 | `name`          | string        | not null                          |
 | `owner_id`      | integer       | not null, foreign key (User)      |
@@ -46,6 +46,8 @@
 | `layout`        | string        | not null                          |
 | `created_at`    | datetime      | not null                          |
 | `modified_at`   | datetime      | not null                          |
+
+* values allowed for color: dark-pink, dark-green, dark-blue, dark-red, dark-teal, dark-brown, dark-orange, dark-purple, dark-warm-gray, light-pink, light-green, light-blue, light-red, light-teal, light-yellow, light-orange, light-purple, light-warm-gray
 
 
 ## `workspaces`
