@@ -11,17 +11,24 @@
   * `POST /api/session` - log in
   * `DELETE /api/session` - log out
 
-### `tasks` (ref.DQ2)
-    
+### `tasks`
+    (ref.DQ2)
   * `GET /api/tasks` - returns all tasks assigned to the current user
   * `GET /api/tasks/:id` - returns a specific task with tags/taggins and likings and followings
     (ref.DQ5)
   * `GET /api/tasks/:user_id` - returns all tasks assigned to the current user
   * `GET /api/tasks/:project_id` - returns all tasks associated with a given project
-  
-  * `POST /api/tasks` - adds task
+  * `GET /api/tasks/:section_id` - returns all tasks associated with a given project
+  * 'POST /api/tasks` - adds task
   * `PATCH /api/tasks/:id` - edits task
   * `DELETE /api/tasks/:id` - removes task
+
+### `sections`
+  * `GET /api/sections/:project_id` - returns all sections for the project 
+  * `GET /api/sections/:id` - returns a specific section 
+  * `POST /api/:project_id/sections` - adds section
+  * `PATCH /api/sections/:id` - edits section
+  * `DELETE /api/sections/:id` - removes section
 
 ### `projects`
   * `GET /api/projects/:workspace_id` - returns all projects for the workspace 
