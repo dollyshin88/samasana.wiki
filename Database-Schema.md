@@ -44,6 +44,20 @@
 - `workspace_id` references `workspaces`
 - `parent_task_id` references `tasks`
 
+## `sections`
+
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| id                | integer   | not null, primary key |
+| name              | string    | not null              |
+| project_id        | integer   | not null, foreign key |
+| order [tentative] | integer   | not null              |
+| created_at        | datetime  | not null              |
+| modified_at       | datetime  | not null              |
+
+- indexed on `project_id`
+- `project_id` references projects
+
 ## `projects`
 
 | **column name** | **data type** | **details**                    |
@@ -180,3 +194,5 @@
 - indexed on `[tag_id, user_id], unique: true`
 - `tag_id` references `tags`
 - `user_id` references `users`
+
+## `user_profile_settings`
