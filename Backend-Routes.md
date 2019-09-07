@@ -16,7 +16,7 @@
   * `GET /api/users/:user_id/tasks` - returns all tasks assigned to the current user
   * `GET /api/projects/:project_id/tasks` - returns all tasks associated with a given project
   * `GET /api/sections/:section_id/tasks` - returns all tasks associated with a given project
-  * 'POST /api/tasks` - adds task
+  * `POST /api/tasks` - adds task
   * `PATCH /api/tasks/:id` - edits task
   * `DELETE /api/tasks/:id` - removes task
 
