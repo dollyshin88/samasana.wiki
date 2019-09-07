@@ -1,6 +1,6 @@
 # MVP List
 
-_Samasana is a clone of Asana, which allows users to create project plans and tasks. It enables users to work collaboratively team members to get the tasks done and move their projects forward._
+_Samasana is a clone of Asana, which allows users to create project plans and tasks. It enables users to work collaboratively team members to get the tasks done and move their projects forward.
 
 ## MVP 1 - 9/9/2019
 ### 1. Hosting on Heroku 
