@@ -1,6 +1,6 @@
 Welcome to the samasana wiki!
 
-+ [MVP list](mvp-list)
++ [MVP List](mvp-list)
 + [Database Schema](database-schema)
 + [Frontend Routes and Components](frontend-routes-and-components)
 + [Backend Routes](backend-routes)
