@@ -7,7 +7,7 @@ _Samasana is a clone of Asana, which allows users to create project plans and ta
 ## MVP 2 - (9/9/2019, 2 days)
 ### 1. New account creation flow
 ### 2. Login/logout 
-### 4. Company home page (splash page) 
+### 3. Company home page (splash page) 
 
 ***
 ## MVP 3 - (9/11/2019, 2 days)
