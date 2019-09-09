@@ -33,7 +33,7 @@ _Samasana is a clone of Asana, which allows users to create project plans and ta
  
 
 ***
-MVP 7 - (9/20/2019, 0.5 days)
+## MVP 7 - (9/20/2019, 0.5 days)
 ### 1. Production README (9/20/2019, 0.5 days)
  
 ***
