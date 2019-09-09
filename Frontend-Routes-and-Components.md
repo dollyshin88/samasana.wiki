@@ -7,7 +7,7 @@
 
 ## Main Component
 
-### `/` => Redirect to `/samasana` if not logged in
+### `/samasana` (Redirect to `/` if not logged in)
 * CompanyHomeHeaderNav
 * CompanyHomeMain
 ### `/samasana/signup`
@@ -16,7 +16,7 @@
 * SessionForm
 
 
-### `/` => Redirect to `/` if logged in
+### `/` (Redirect to `/samasana` if logged in)
 * WorkspaceHomeMain
   * ProjectList
      * ProjectThumbnail
