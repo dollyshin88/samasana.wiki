@@ -13,23 +13,24 @@ _Samasana is a clone of Asana, which allows users to create project plans and ta
 ## MVP 3 - (9/11/2019, 2 days)
 ### 1. Demo login
 ### 2. Workspace home page & side nav
-### 3. New project creation flow
+### 3. New project creation flow - CRUD
 
 ***
 ## MVP 4 - (9/13/2019, 2 days)
-### 1. New task creation
-### 2. Project board view with movable sections
-### 3. Project list view with movable sections 
+### 1. New task creation - CRUD 
+### 2. My Tasks page
 
 ***
 ## MVP 5 - (9/16/2019, 2 days) 
-### 1. Tags for tasks
-### 2. Invite members to workspace
+### 1. Project board view with movable sections
+### 2. Project list view with movable sections 
+
 
 ***
 ## MVP 6 - (9/18/2019, 2 day)
 ### 1. User profile settings
 ### 2. Workspace settings
+### 3. Tags for tasks
  
 
 ***
@@ -45,5 +46,6 @@ _Samasana is a clone of Asana, which allows users to create project plans and ta
 ### 4. Tasks search
 ### 5. Conversations
 ### 6. Project calendar view
+### 7. Invite members to workspace
   
 
